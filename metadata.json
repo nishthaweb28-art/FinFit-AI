@@ -1,0 +1,6 @@
+{
+  "name": "FinFit AI",
+  "description": "An AI-powered MSME Financial Health Card platform that aggregates alternate data, runs AI analysis, and issues digital health cards and credit recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
